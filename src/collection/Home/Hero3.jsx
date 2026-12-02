@@ -55,6 +55,7 @@ const Hero3 = () => {
             
                 <div className="head flex relative justify-between  font-[Playfair_Display] text-[24px] gap-[26px] items-center">
                     <h1 className=' leading-[24px] w-[80%]'>Seasonal Fruit Tart</h1>
+                    
                     <div className="price absolute top-0 right-0 text-[22px] text-[#867020]">$7.25</div>
                     
                 </div>
